@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Demo For XSS and eval()</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Vulnerabilities Demo</h1>
+
+    <section>
+        <h2>1. XSS (Script Injection)</h2>
+        <input type="text" id="xssInput" placeholder="Enter message">
+        <button onclick="vulnerableXSS()">Vulnerable Submit</button>
+        <button onclick="safeXSS()">Safe Submit</button>
+        <div id="xssMessages" class="output"></div>
+    </section>
+
+    <section>
+        <h2>2. Dynamic Evaluation (`eval`)</h2>
+        <input type="text" id="evalInput" placeholder="Enter expression">
+        <button onclick="vulnerableEval()">Vulnerable Eval</button>
+        <button onclick="safeEval()">Safe Eval</button>
+        <div id="evalOutput" class="output"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
